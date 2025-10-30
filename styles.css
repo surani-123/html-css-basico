@@ -1,0 +1,114 @@
+/*Selección por etiqueta*/
+body {
+	font-family: Courier New;
+	background-color: #8EC5FF;
+	margin: 20px;
+
+	}
+h1{
+	color: darkblue;
+	text-align: center;
+   }
+h2 {
+	color: #7EEAF7;
+ }
+
+p {
+	background-color: #FFDF20;
+  }
+
+/*selección por clase*/
+.destacado{
+	color: #6E11B0;
+	font-weight: bold;
+  }
+/*selepcione por ID*/
+#titulo-principal{
+	background-color: #9B7DB0;
+	padding: 15px;
+	border-padius: 5px;
+  }
+/*Estilo para etiquetas de formulario*/
+label{
+	font-weight: bold;
+	display: inline-block;
+	width: 95xp;
+  }
+input{
+	padding: 5px;
+	border: 1px solid #CSS;
+	border-radius: 3px;
+  }
+button{
+	background-color: darkblue;
+	color: white;
+	border: none;
+	padding: 8px 15px;
+	border-radius: 5px;
+	cursor: pointer;
+  }
+button:hover {
+    background: yellow;
+  }
+/*Estilo general para la tabla*/
+table {
+	border-collapse: collapse;
+	width: 100%;
+	margin: 15px auto;
+	border: 2px solid black;
+  }
+/* bordes para seldas */
+th, td {
+	border: 1px solid black;
+	padding: 8px;
+	text-align: center;
+  }
+/*Encabesados de fondo*/
+th{
+	background-color: #2349A6;
+  }
+/* selección de hijos */
+.contenedor p {
+	color: purple;
+  }
+/* selepcion especifica */
+.contenedor .nota{
+	font-style: italic;
+	background-color: #eee;
+	madding: 5px;
+  }
+/****** solución taller *****/
+p {
+	background-color: yellow;
+  }
+ul {
+	list-style-type: circle;
+  }
+img {
+	width: 200px;
+	display: block;
+	margin: 0 auto;
+  }
+ .destacado {
+  	border:3px solid red;
+  }
+
+a:hover{
+	color: green;	
+}
+
+.contenedor p:not(.nota){
+	color: blue;
+}
+
+.nota p {
+	color:red;
+}
+
+#enviar{
+	background-color: green ;
+}
+
+button:hover{
+    background-color: yellow !important;
+}
